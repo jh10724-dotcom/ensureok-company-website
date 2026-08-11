@@ -396,8 +396,7 @@ export default function Page() {
                           window.scrollTo({ top: 0, behavior: 'smooth' })
                         }
                         if (key === 'semantix') {
-                          setActiveNav('semantix')
-                          semantixSectionRef.current?.scrollIntoView({ behavior: 'smooth' })
+                          window.location.assign('https://semantix.ensureok.ai/')
                         }
                         if (key === 'baoduile') {
                           setActiveNav('baoduile')

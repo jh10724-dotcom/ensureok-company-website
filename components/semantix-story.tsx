@@ -231,7 +231,10 @@ export function SemantixStory() {
           <p className="font-mono text-[10px] tracking-[0.24em] text-[#168b6d]">WHAT SEMANTIX DOES</p>
           <h3 className="mt-7 max-w-xl font-brand text-[clamp(2.7rem,5.8vw,6.5rem)] font-black leading-[0.98] tracking-[-0.02em]">让每次推理，<br />成为下一次的<br /><span className="text-[#168b6d]">上下文。</span></h3>
           <p className="mt-8 max-w-md font-brand text-sm font-bold leading-7 text-[#101313]/55">Semantix 面向智能体的记忆与推理场景，通过语义缓存与持续积累，减少重复计算，让 Agent 越用越懂上下文。</p>
-          <a href="https://github.com/Gnosil/semantix" target="_blank" rel="noreferrer" className="group mt-9 inline-flex items-center gap-3 border-b border-[#101313] pb-2 font-mono text-[11px] tracking-[0.18em] transition-colors hover:border-[#168b6d] hover:text-[#168b6d]">VIEW GITHUB<ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></a>
+          <div className="mt-9 flex flex-col items-start gap-4">
+            <a href="https://github.com/Gnosil/semantix" target="_blank" rel="noreferrer" className="group inline-flex items-center gap-3 border-b border-[#101313] pb-2 font-mono text-[11px] tracking-[0.18em] transition-colors hover:border-[#168b6d] hover:text-[#168b6d]">VIEW GITHUB<ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></a>
+            <a href="https://semantix.ensureok.ai/" className="group inline-flex items-center gap-3 border-b border-[#101313] pb-2 font-brand text-sm font-bold tracking-[0.08em] transition-colors hover:border-[#168b6d] hover:text-[#168b6d]">查看官网<ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></a>
+          </div>
         </div>
 
         <div className="border-t border-[#101313]">
